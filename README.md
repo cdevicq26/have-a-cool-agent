@@ -8,20 +8,21 @@ Ton propre agent Claude, qui vit sur ton ordinateur et que tu joins depuis ton i
 
 Il te faut un Mac ou un PC Windows, et un abonnement Claude Pro. Pas besoin de savoir coder.
 
-## Où en est-on ?
+## Les trois morceaux
 
-| | État |
+| | Où le trouver |
 |---|---|
-| Le guide | ✅ Ouvert à tous |
-| L'app iPhone | 🔜 Bêta TestFlight : le lien sera ici |
-| Le pont, qui relie l'app à ton ordinateur | 🔜 Le téléchargement sera ici |
+| **Le guide** | [GUIDE.md](GUIDE.md) |
+| **L'app iPhone**, en bêta | [Rejoindre sur TestFlight](https://testflight.apple.com/join/MBKnKRgt), 100 places pour commencer |
+| **Le pont**, qui relie l'app à ton ordinateur | [Télécharger le zip](https://github.com/cdevicq26/have-a-cool-agent/releases/latest/download/have-a-cool-pont.zip) |
 
-Tu n'as pas besoin d'attendre : les parties 1 à 8 et 10 à 13 du guide marchent sans l'app. Pour ton téléphone, la partie 9 présente aussi une solution comprise dans Claude.
+**Commence par le guide.** L'app seule ne fait rien : elle a besoin d'un agent et du pont sur ton ordinateur. Si la bêta est complète, les parties 1 à 8 et 10 à 13 du guide marchent sans elle.
 
 ## À savoir avant de commencer
 
 - C'est une **bêta** : il y aura des bugs. Garde une copie de tes fichiers importants.
 - Un agent peut lire des fichiers et lancer des commandes sur ton ordinateur. Lis la partie 8 du guide, sur la sécurité, avant de lui donner des droits.
+- **Ton téléphone ne sonne pas encore** quand l'agent t'écrit : ouvre l'app pour voir ses messages.
 - Sous Windows, l'installation du pont a été essayée en simulation, pas encore par nous sur un vrai PC.
 - Ce projet est indépendant. Il n'est ni fait ni approuvé par Anthropic.
 
@@ -31,4 +32,6 @@ C'est un projet communautaire. Les retours se font sur [have-a-cool-retours](htt
 
 ## Droits
 
-Tu peux suivre, copier et adapter le guide pour ton propre agent. Merci de ne pas le revendre. La rétro-ingénierie de l'app et du pont est interdite.
+Tu peux suivre, copier et adapter le guide pour ton propre agent. Merci de ne pas le revendre.
+
+Le pont a sa propre licence, dans le fichier `LICENCE.md` du zip : tu peux l'installer et l'adapter chez toi, mais pas le vendre, le redistribuer ou en faire une app concurrente. La rétro-ingénierie de l'app est interdite.

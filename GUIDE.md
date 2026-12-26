@@ -19,11 +19,11 @@ Dans les exemples, l'agent s'appelle **Atlas** et son utilisatrice **Léa**. Rem
 |---|---|---|
 | Un Mac ou un PC Windows, allumé quand tu veux joindre l'agent | | Tout |
 | Un abonnement Claude Pro | <https://claude.ai> | Tout |
-| Un iPhone et l'app **Have a Cool Agent** | Bêta TestFlight, voir la [page d'accueil](README.md) | Le téléphone |
-| Le pont, `have-a-cool-pont.zip` | Même page | Le téléphone |
+| Un iPhone et l'app **Have a Cool Agent** | [Bêta TestFlight](https://testflight.apple.com/join/MBKnKRgt) | Le téléphone |
+| Le pont, `have-a-cool-pont.zip` | [Téléchargement](https://github.com/cdevicq26/have-a-cool-agent/releases/latest/download/have-a-cool-pont.zip) | Le téléphone |
 | Tailscale, gratuit | <https://tailscale.com/download> | Le téléphone |
 
-Regarde d'abord sur la [page d'accueil](README.md) si l'app et le pont sont ouverts à tous. En attendant, tu peux déjà construire l'agent sur l'ordinateur : il marche très bien sans eux.
+Commence par construire l'agent sur l'ordinateur : il marche très bien sans l'app ni le pont.
 
 **Les cinq étapes**
 
@@ -731,7 +731,7 @@ Pour appliquer les changements, relance l'installeur, sans option. Ta configurat
 - **Vocaux :** sur un Mac à puce Apple seulement, et si tu installes Whisper. Les commandes sont dans le `LISEZMOI.md` du pont.
 - **Windows :** les rappels, l'agenda du Mac, les aperçus de documents et le pilotage de Chrome n'y marchent pas.
 - **Les noms :** Margay, KADY et Have a Cool Agent sont la même app, renommée plusieurs fois. Les anciens noms restent dans des fichiers et des réglages : ne les change pas.
-- **Partage :** ne redistribue pas le pont. Envoie plutôt le lien de la page d'accueil. La rétro-ingénierie de l'app et du pont est interdite.
+- **Partage :** ne redistribue pas le pont. Envoie plutôt le lien de la page d'accueil. Ce que tu peux en faire est écrit dans `LICENCE.md`.
 - **Onglets inutiles :** certains écrans ont été faits pour un usage personnel. Ignore-les.
 - **L'app et le pont évoluent vite.** Garde une copie de `~/.config/kady-pont/` avant une mise à jour.
 
