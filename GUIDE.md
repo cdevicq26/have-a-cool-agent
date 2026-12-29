@@ -81,7 +81,7 @@ Tout le reste de ce guide est une référence : consulte-la au besoin.
 
 **Ce que tu gardes, sauf si elle le refuse en connaissance de cause :** l'accord avant tout envoi, paiement ou suppression ; les secrets hors du dossier (Trousseau sur Mac, Gestionnaire d'identifiants sur Windows) ; la lecture seule d'abord ; le pont accessible seulement par Tailscale ; un `permission_mode` autre que `bypassPermissions`.
 
-**Ce que tu lui laisses faire elle-même :** taper ses mots de passe, se connecter à ses comptes, scanner le code carré, accepter les autorisations du système.
+**Ce que tu lui laisses faire elle-même :** taper ses mots de passe, se connecter à ses comptes, scanner le QR code, accepter les autorisations du système.
 
 **Quand elle demande quelque chose de nouveau**, choisis la forme la plus simple :
 
@@ -686,9 +686,9 @@ Si Windows demande d'autoriser Python sur le réseau, accepte : sinon l'iPhone n
 
 ### Relier l'iPhone
 
-Un **code carré** s'affiche, valable 10 minutes. Dans l'app, touche **Relier mon ordinateur** (sur l'accueil, ou dans les réglages), puis **Scanner le code**, et vise l'écran. **Scanne-le une seule fois** : il ne sert qu'une fois. Ton agent apparaît avec son nom : écris-lui « bonjour » pour vérifier.
+L'installeur ouvre une page avec un **QR code** en points, valable 10 minutes. Dans l'app : « J'ai déjà un agent », copie le message si on te le propose, puis « Le QR code est affiché » (« Viser le code » avant la version 63). **Scanne-le une seule fois** : il ne sert qu'une fois. La commande confirme quand l'iPhone est relié.
 
-Pour un nouveau code : `./tools/installer --qr` sur Mac, `python tools\installer_windows.py --qr` sur Windows.
+Pour un nouveau QR code : `./tools/installer --relier` sur Mac, `python tools\installer_windows.py --relier` sur Windows. Garde ce dessin-là : l'app le transforme en agent.
 
 Le pont démarre ensuite tout seul à l'ouverture de ta session et redémarre s'il s'arrête. Règle aussi l'ordinateur pour qu'il ne se mette pas en veille.
 
@@ -719,7 +719,7 @@ Pour appliquer les changements, relance l'installeur, sans option. Ta configurat
 | Ce que tu vois | À vérifier |
 |---|---|
 | L'app ne trouve pas l'ordinateur | Allumé et réveillé ? Tailscale connecté des deux côtés, même compte ? Sous Windows, Python est-il autorisé dans le pare-feu ? |
-| Le téléphone était relié, puis sa clé est refusée | Fais un nouveau code avec `--qr` et scanne-le **une seule fois**. S'il est refusé aussi, retire l'ordinateur dans l'app et recommence. |
+| Le téléphone était relié, puis sa clé est refusée | Fais un nouveau QR code avec `--relier` et scanne-le **une seule fois**. S'il est refusé aussi, retire l'ordinateur dans l'app et recommence. |
 | L'agent ne répond pas | Lance `claude` dans un terminal : es-tu toujours connecté ? |
 | « Port déjà pris » | Un autre pont tourne. L'installeur dit lequel. |
 | L'agent refuse presque tout | La commande n'est pas autorisée dans `.claude/settings.json`, ou le dossier n'a pas été approuvé (partie 8). |
