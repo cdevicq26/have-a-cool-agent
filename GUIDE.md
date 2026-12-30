@@ -730,7 +730,7 @@ Pour appliquer les changements, relance l'installeur, sans option. Ta configurat
 - **Notifications :** elles passent par une clé Apple liée à l'app, que seul son éditeur possède. Sans elle, tes messages arrivent bien dans l'app, mais le téléphone ne sonne pas.
 - **Vocaux :** sur un Mac à puce Apple seulement, et si tu installes Whisper. Les commandes sont dans le `LISEZMOI.md` du pont.
 - **Windows :** les rappels, l'agenda du Mac, les aperçus de documents et le pilotage de Chrome n'y marchent pas.
-- **Les noms :** Margay, KADY et Have a Cool Agent sont la même app, renommée plusieurs fois. Les anciens noms restent dans des fichiers et des réglages : ne les change pas.
+- **Les noms :** certains fichiers et réglages gardent d'anciens noms techniques (`kady-pont` par exemple). Ne les change pas : l'app et le pont les cherchent sous ces noms.
 - **Partage :** ne redistribue pas le pont. Envoie plutôt le lien de la page d'accueil. Ce que tu peux en faire est écrit dans `LICENCE.md`.
 - **Onglets inutiles :** certains écrans ont été faits pour un usage personnel. Ignore-les.
 - **L'app et le pont évoluent vite.** Garde une copie de `~/.config/kady-pont/` avant une mise à jour.
